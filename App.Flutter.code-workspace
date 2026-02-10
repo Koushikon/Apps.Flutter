@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"**/*.ini": true,
+			"**/.git": true,
+			"**/*.o": true,
+			"**/*.exe": true,
+		},
+	}
+}
